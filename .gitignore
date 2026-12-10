@@ -1,0 +1,5 @@
+# nada de build em tempo de clone: index.js e versionado porque e o entry real
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
